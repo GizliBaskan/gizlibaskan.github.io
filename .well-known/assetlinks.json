@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "gizlibaskan.kuryetakip",
+        "sha256_cert_fingerprints": ["73:54:A3:EA:BA:5A:2D:A2:41:E2:5A:63:DF:50:DD:A7:4A:19:21:61:99:5C:BB:14:FF:BB:98:DF:CE:D4:F0:DC"]
+      }
+    }]
